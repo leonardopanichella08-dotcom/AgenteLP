@@ -28,12 +28,15 @@ export const CATEGORIES = [
       ['viso-rf-mono', 'Radiofrequenza Monopolare'],
       ['viso-ossigeno', 'Veicolazione transdermica con ossigeno compresso'],
       ['viso-iono-veic', 'Ionoforesi veicolante'],
+      ['viso-idrafacial', 'IdraFacial'],
     ],
   },
   {
     id: 'corpo',
     label: 'CORPO',
     items: [
+      ['corpo-bodytherm', 'Bodytherm AI (analisi)'],
+      ['corpo-polar-flow', 'Polar Flow (analisi)'],
       ['corpo-onde-urto-vacuum', "Onde d'urto con vacuum"],
       ['corpo-dren-tone', 'Dren-Tone'],
       ['corpo-onda-urto', "Onda d'urto"],
@@ -42,6 +45,8 @@ export const CATEGORIES = [
       ['corpo-rf-mono', 'Radiofrequenza monopolare'],
       ['corpo-termosauna', 'Termosauna'],
       ['corpo-crioterapia', 'Crioterapia a placche'],
+      ['corpo-ems', 'EMS'],
+      ['corpo-vibrplate', 'VibrPlate'],
     ],
   },
 ];

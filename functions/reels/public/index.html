@@ -66,15 +66,20 @@
         </div>
         <aside class="picker" id="picker">
           <div class="picker-head">
-            <span>Di che trattamento fa parte?</span>
+            <span>Di che trattamento fa parte? (anche più di uno)</span>
             <span class="current" id="current-label"></span>
           </div>
+          <label class="title-row">
+            <span>Nome processo</span>
+            <input type="text" id="title-input" list="title-list" maxlength="120" placeholder="es. Applicazione gel conduttore" enterkeyhint="done" autocomplete="off" />
+          </label>
+          <datalist id="title-list"></datalist>
           <div class="cat-tabs" id="cat-tabs"></div>
           <div class="chips" id="chips"></div>
           <div class="picker-foot">
             <button class="chip" id="back-btn">↑ Indietro</button>
             <button class="chip discard" id="discard-btn">Da scartare</button>
-            <button class="chip" id="skip-btn">Avanti ↓</button>
+            <button class="chip next" id="skip-btn">Avanti ↓</button>
           </div>
         </aside>
       </div>

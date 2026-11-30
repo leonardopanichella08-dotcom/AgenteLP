@@ -38,7 +38,9 @@ vedono tramite link firmati validi 7 giorni.
 Niente database: tutto nel bucket R2.
 
 - `media/<id>/<nome file>` – il file caricato
-- `tags/<id>/<trattamento>` – file vuoto che indica il trattamento scelto
+- `tags/<id>/<trattamento>` – una voce per ogni cartella (un file può stare in più cartelle)
+- `names/<id>/<nome processo>` – nome del processo, usato anche come nome del file negli ZIP
+- `thumbs/<id>.jpg` – anteprima generata nel browser al caricamento (o alla prima visione)
 
 ## Sviluppo locale
 
